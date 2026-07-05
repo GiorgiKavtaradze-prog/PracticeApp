@@ -11,7 +11,6 @@ public static class FirstUniqueCharacterFinder
         var charCounts = s.GroupBy(c => c).ToDictionary(g => g.Key, g => g.Count());
         return s.Select((c, i) => i).Where(i => charCounts[s[i]] == 1).DefaultIfEmpty(-1).First();
     }
-
     public static void Run()
     {
         Console.WriteLine("=== First Unique Character Finder ===");

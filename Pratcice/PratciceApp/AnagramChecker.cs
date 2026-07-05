@@ -10,7 +10,6 @@ public static class AnagramChecker
         if (s1.Length != s2.Length) return false;
         return s1.OrderBy(c => c).SequenceEqual(s2.OrderBy(c => c));
     }
-
     public static void Run()
     {
         Console.WriteLine("=== Anagram Checker ===");

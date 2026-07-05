@@ -12,7 +12,6 @@ public static class RepeatedSubstringChecker
             .Where(d => n % d == 0)
             .Any(d => string.Concat(Enumerable.Repeat(s.Substring(0, d), n / d)) == s);
     }
-
     public static void Run()
     {
         Console.WriteLine("=== Repeated Substring Checker ===");

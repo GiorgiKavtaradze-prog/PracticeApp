@@ -9,7 +9,6 @@ public static class SentencePartCounter
     {
         return input.Split(' ', StringSplitOptions.RemoveEmptyEntries).Length;
     }
-
     public static void Run()
     {
         Console.WriteLine("=== Sentence Part Counter ===");
