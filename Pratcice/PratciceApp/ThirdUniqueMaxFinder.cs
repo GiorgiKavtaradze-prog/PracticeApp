@@ -10,7 +10,6 @@ public static class ThirdUniqueMaxFinder
         var distinctSorted = nums.Distinct().OrderByDescending(x => x).ToArray();
         return distinctSorted.Length >= 3 ? distinctSorted[2] : distinctSorted[0];
     }
-
     public static void Run()
     {
         Console.WriteLine("=== Third Unique Maximum Finder ===");

@@ -7,7 +7,6 @@ internal class MostFrequentElementFinder
     public static void Run()
     {
         Console.WriteLine("\n=== Task: Most Frequent Element in Array ===");
-        
         while (true)
         {
             int count = InputHelper.GetIntInput("How many numbers in the array? ");
@@ -17,9 +16,7 @@ internal class MostFrequentElementFinder
                 Console.WriteLine("Please enter a positive number.");
                 continue;
             }
-            
             int[] arr = InputHelper.GetIntArrayInput(count, $"Enter {count} numbers separated by spaces: ");
-            
             if (arr.Length > 0)
             {
                 int result = MostFrequentElement(arr);
@@ -27,7 +24,6 @@ internal class MostFrequentElementFinder
                 Console.WriteLine($"Output: {result}");
                 Console.WriteLine();
             }
-            
             string continueChoice = InputHelper.GetStringInput("Continue? (yes/no): ");
             if (continueChoice.ToLower() != "yes")
                 break;

@@ -7,7 +7,6 @@ internal class LongestPalindromeChecker
     public static void Run()
     {
         Console.WriteLine("\n=== Task: Longest Palindromic Substring ===");
-        
         while (true)
         {
             string input = InputHelper.GetStringInput("Enter a string (or 'exit' to quit): ");
@@ -26,7 +25,6 @@ internal class LongestPalindromeChecker
     {
         if (s == null || s.Length < 1)
             return "";
-    
         var palindromes = Enumerable.Range(0, s.Length)
             .SelectMany(i => new[] 
             { 
@@ -34,7 +32,6 @@ internal class LongestPalindromeChecker
                 ExpandAroundCenter(s, i, i + 1) 
             })
             .ToList();
-        
         return palindromes.OrderByDescending(p => p.Length).First();
     }
 
@@ -45,7 +42,6 @@ internal class LongestPalindromeChecker
             left--;
             right++;
         }
-        
         return s.Substring(left + 1, right - left - 1);
     }
 }
